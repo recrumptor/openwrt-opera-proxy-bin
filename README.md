@@ -73,5 +73,7 @@ apk add --allow-untrusted /tmp/opera-proxy-*.apk /tmp/luci-app-opera-proxy-*.apk
       "server_port": 18081
     }
 ```
+Появился лёгкий порт на Safe-Rust [pintortiedt926-cyber/openwrt-opera-proxy-rust](https://github.com/pintortiedt926-cyber/openwrt-opera-proxy-rust)
+советую к нему присмотреться.
 ## Скриншоты (luci-app-opera-proxy, OpenWrt 25.12.5)
 <p float="left"> <img src="assets/opera1.jpg" width="880" /> </p>
